@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Renz Portfolio</title>
+<link rel="stylesheet" href="index.css">
+</head>
+    <body>
+    <header>
+        <div class="logo">RL</div>
+        <nav>
+        <a href="#thing">Home</a>
+        <a href="#about">About</a>
+        <a href="#exp">Experience</a>
+        <a href="#proj">Projects</a>
+        <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+        <section class="thing" id="thing">
+        <div class="thing-box">
+            <img src="img/me.jpg" alt="Renz" class="thing-img">
+            <div class="thing-text">
+            <h1>Hi, I'm Renz</h1>
+            <p class="intro-text">
+            A BSIT student passionate about technology, design, and development.  
+            Currently studying at Batangas State University - The NEU, where I continue to 
+            explore web development, 3D modeling, and making digital projects.  
+            I enjoy building websites, experimenting with modern tools, and working on 
+            projects that combine creativity with functionality.
+            </p>
+            </div>
+        </div>
+        </section>
+
+
+    <section class="about" id="about">
+        <h2>More About Me</h2>
+        <p> Beyond academics, I like experimenting with creative and technical projects.  
+        From building interactive websites to making 3D models, I enjoy learning 
+        new skills that challenge me to think harder.  
+        I’m curious about how technology shapes the future, and I aim to contribute by 
+        creating meaningful and innovative digital experiences.</p>
+    </section>
+
+    <section class="exp" id="exp">
+
+        <button class="btn" onclick="toggleBox('exp-box')">See My Experience</button>
+        <div class="txt" id="exp-box">
+        <p>I have expirience in working in IT as back when i was grade-12 we were tasked to have our immersion
+            simillar to being an OJT where we had to work for a company for 80 hours for those 80 hours i did a variety of things
+            like coding photoshop and helping with some physical labour. I have also worked on school projects in web design, PHP, and database systems. I also explore 3D modeling.</p>
+        </div>
+
+        <button class="btn" onclick="toggleBox('skills-box')">See My Skills</button>
+        <div class="txt" id="skills-box">
+        <p>I am confident in my skills when it comes to basic coding like HTML, CSS, JS, PHP etc...
+        i have a hobby of 3d modeling in games like in roblox where i make Cars, Mechas, And Suits of armor,
+        and im trying to get into blender and develop my 3d modeling skills there.
+        </p>
+        </div>
+
+        <button class="btn" onclick="toggleBox('goals-box')">See My Goals</button>
+        <div class="txt" id="goals-box">
+        <p>My goal is to become a professional developer and make projects in IT and gaming industries that will give me a lotta money. Money is nice.</p>
+        </div>
+    </section>
+
+    <section class="proj" id="proj">
+        <h2>Projects</h2>
+        <div class="proj-grid">
+        <div class="proj-card">
+            <img src="img/proj1.png" alt="Project 1">
+            <h3>Project 1</h3>
+            <p>For the first project i made a personal intro page for myseld, designed as an academic activity. 
+                It features a background image and structured sections that introduce basic details such as name, 
+                age, birthday, and educational background as a BSIT-NT student at Batangas State University, 
+                Lipa Campus. The page also highlights hobbies like gaming, 3D modeling, and reading comics, 
+                along with a personal motivational quote. A simple footer includes navigation to the next activity and copyright information, 
+                making the page a clean and straightforward self-introduction..</p>
+        </div>
+        <div class="proj-card">
+            <img src="img/proj2.png" alt="Project 2">
+            <h3>Project 2</h3>
+            <p>This project i made featured a structured table that highlights my favorite mangas, 
+                animes, movies, manhwas, and games. Each category is organized into rows with clickable images 
+                linking to external sources such as MyAnimeList, Crunchyroll, Webtoons, Steam, and IMDb. 
+                The page uses a background image for visual appeal, includes headers and footers for structure, 
+                and provides navigation back to the introduction page. Overall, it serves as a personalized 
+                multimedia catalog of interests, blending text, images, and hyperlinks in an engaging format.
+            </p>
+        </div>
+        <div class="proj-card">
+            <img src="img/proj3.png" alt="Project 3">
+            <h3>Project 3</h3>
+            <p>For this project i made an Elden Ring introduction page that showcases the game’s world, classes, 
+                and bosses in an interactive format. It features a fixed navigation bar for easy access, 
+                a hero section with lore buttons, and a detailed display of starter classes alongside upcoming class previews. 
+                The page also highlights remembrance bosses split into two sections, each with scrollable boss images and expandable information. 
+                Styled with Bootstrap 5 and custom CSS, and enhanced by JavaScript for interactivity, 
+                it provides users with a visually engaging and informative fan guide to the Lands Between.</p>
+        </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact</h2>
+        <button class="btn" onclick="toggleBox('contact-box')">Show Contact Form</button>
+        <div class="txt" id="contact-box">
+        <form id="form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send</button>
+        </form>
+        <p id="msg"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> Renz Portfolio</p>
+    </footer>
+
+    <script src="index.js"></script>
+    </body>
+</html>
